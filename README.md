@@ -1,4 +1,4 @@
-# AVANCE-ABP
+# AVANCE-ABP (GONZALEZ, MIRANDA, FARRO, BARRAGAN, GARCÍA Y ZAMBRANO)
 # SCIENCE LAB – Laboratorio Científico Interactivo
 
 ## 1. Contexto del problema
