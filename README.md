@@ -21,4 +21,4 @@ La aplicación contará con las siguientes funcionalidades principales:
 
 ## 3. Diagrama de flujo de la aplicación
 El siguiente diagrama representa el funcionamiento de SCIENCE LAB, desde el inicio del programa hasta la selección de las diferentes actividades científicas, la presentación de resultados y la opción de finalizar.
-![Diagrama de flujo SCIENCE LAB](Diagrama.png)
+![Diagrama de flujo SCIENCE LAB](Science Lab.png)
